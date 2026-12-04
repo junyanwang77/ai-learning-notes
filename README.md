@@ -8,6 +8,7 @@
 ai-learning-notes/
 ├── MCP/                              # Model Context Protocol
 ├── cc-suite/                         # Claude ↔ Codex 协作
+├── daily-ai-news-recovery/           # AI 日报质量恢复 · 实战复盘、心智模型与错题本
 ├── Git/                              # Git 版本控制 · 学习地图
 ├── command-line/                     # 命令行工具 · 学习地图
 ├── Claude-Code/                      # Claude Code 参数 · 学习地图
@@ -29,6 +30,13 @@ ai-learning-notes/
 | 文章 | 简介 | 日期 |
 |------|------|------|
 | [我是怎么用 cc-suite 把 Claude 和 Codex 接起来的](./cc-suite/我是怎么用cc-suite把Claude和Codex接起来的.md) | 实践笔记，走完 init → audit → implement → verify 一整套流程 | 2026-07 |
+
+### AI 日报质量恢复（daily-ai-news 工程复盘）
+| 文章 | 简介 | 日期 |
+|------|------|------|
+| [我是怎么用一周把 AI 日报从翻车救回可用状态的](./daily-ai-news-recovery/01-实战复盘-我是怎么用一周把AI日报从翻车救回可用状态的.md) | 实战复盘，三 AI 分工、第三轮做减法、V3.1 五天冻结试运行到 V3.2 收口 | 2026-12 |
+| [AI 自动化内容流水线的 6 条工程原则](./daily-ai-news-recovery/02-心智模型-AI自动化内容流水线的6条工程原则.md) | 心智模型，脱离具体业务沉淀可复用到任何 AI 自动化项目的通用规律 | 2026-12 |
+| [真实生产中的 8 个隐蔽故障模式](./daily-ai-news-recovery/03-踩坑错题本-真实生产中的8个隐蔽故障模式.md) | 踩坑错题本，8 张卡片速查真实生产暗雷与 V3.2 防复发解法 | 2026-12 |
 
 ### Git 版本控制
 | 文章 | 生成模型 | 日期 |
